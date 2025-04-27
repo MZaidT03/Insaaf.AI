@@ -1,0 +1,916 @@
+[
+  {
+    "id": 1,
+    "question_en": "What is the procedure for talaq in Pakistan?",
+    "question_ur": "پاکستان میں طلاق کا طریقہ کار کیا ہے؟",
+    "answer_en": "A husband pronounces talaq orally or via a Deed of Divorce and must send a written notice to the Union Council and a copy to his wife under Section 7 of the Muslim Family Laws Ordinance 1961. An Arbitration Council is formed within 30 days for reconciliation. Talaq is effective after a 90-day iddat period, and a certificate is issued.",
+    "answer_ur": "شوہر زبانی یا طلاق کے دستاویز کے ذریعے طلاق دیتا ہے اور مسلم فیملی لاز آرڈیننس 1961 کی دفعہ 7 کے تحت یونین کونسل کو تحریری نوٹس اور بیوی کو کاپی بھیجنی ہوتی ہے۔ 30 دنوں میں مصالحتی کونسل بنتی ہے۔ طلاق 90 دن کی عدت کے بعد مؤثر ہوتی ہے، اور سرٹیفکیٹ جاری ہوتا ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 2,
+    "question_en": "What happens if talaq is not registered with the Union Council?",
+    "question_ur": "اگر طلاق یونین کونسل کے ساتھ رجسٹرڈ نہ ہو تو کیا ہوتا ہے؟",
+    "answer_en": "A verbal talaq is not legally recognized without written notice to the Union Council, treated as no divorce. This can lead to bigamy charges if the wife remarries. The husband may face up to one year imprisonment or a Rs. 5000 fine.",
+    "answer_ur": "زبانی طلاق بغیر یونین کونسل کو تحریری نوٹس کے قانونی طور پر تسلیم نہیں ہوتی، اسے طلاق نہ ہونے کے طور پر سمجھا جاتا ہے۔ اس سے بیوی کے دوبارہ شادی پر دو شادیوں کے الزامات لگ سکتے ہیں۔ شوہر کو ایک سال قید یا 5000 روپے جرمانہ ہو سکتا ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 3,
+    "question_en": "What is the iddat period for talaq?",
+    "question_ur": "طلاق کے لیے عدت کی مدت کیا ہے؟",
+    "answer_en": "The iddat period is 90 days from the date the Union Council receives the talaq notice. Talaq is not effective during this period, allowing reconciliation. If the wife is pregnant, it extends until delivery plus 90 days.",
+    "answer_ur": "عدت کی مدت یونین کونسل کو طلاق کا نوٹس موصول ہونے سے 90 دن ہے۔ اس دوران طلاق مؤثر نہیں ہوتی، مصالحت ممکن ہے۔ اگر بیوی حاملہ ہو تو یہ بچے کی پیدائش کے علاوہ 90 دن تک بڑھتی ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 4,
+    "question_en": "Can a husband revoke a talaq?",
+    "question_ur": "کیا شوہر طلاق واپس لے سکتا ہے؟",
+    "answer_en": "A husband can revoke talaq before the iddat period ends, unless it’s the third pronouncement. Revocation can be express or implied, but a triple talaq requires an intervening marriage to reconcile.",
+    "answer_ur": "شوہر عدت کی مدت ختم ہونے سے پہلے طلاق واپس لے سکتا ہے، سوائے اس کے کہ یہ تیسری طلاق ہو۔ واپسی واضح یا غیر واضح ہو سکتی ہے، لیکن تین طلاق کے بعد مصالحت کے لیے درمیانی شادی ضروری ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 5,
+    "question_en": "What is a triple talaq?",
+    "question_ur": "تین طلاق کیا ہے؟",
+    "answer_en": "Triple talaq is when a husband pronounces talaq three times, making the divorce final and irrevocable without an intervening marriage. It should be avoided in Divorce Deeds to allow revocation.",
+    "answer_ur": "تین طلاق وہ ہے جب شوہر تین بار طلاق دیتا ہے، جس سے طلاق حتمی اور ناقابل واپسی ہو جاتی ہے بغیر درمیانی شادی کے۔ طلاق کے دستاویزات میں اس سے بچنا چاہیے تاکہ واپسی ممکن ہو۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961",
+    "category": "Talaq"
+  },
+  {
+    "id": 6,
+    "question_en": "How is talaq notice served if the wife’s whereabouts are unknown?",
+    "question_ur": "اگر بیوی کا پتہ معلوم نہ ہو تو طلاق کا نوٹس کیسے دیا جاتا ہے؟",
+    "answer_en": "If the wife’s whereabouts are unknown, the husband can serve the talaq notice through a newspaper approved by the Union Council after attempting service through her immediate family.",
+    "answer_ur": "اگر بیوی کا پتہ معلوم نہ ہو تو شوہر اس کے قریبی خاندان کے ذریعے نوٹس دینے کی کوشش کے بعد یونین کونسل کے منظور شدہ اخبار کے ذریعے طلاق کا نوٹس دے سکتا ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 7,
+    "question_en": "What is Talaq-i-Tafweez?",
+    "question_ur": "طلاقِ تفویض کیا ہے؟",
+    "answer_en": "Talaq-i-Tafweez is the delegated right of divorce granted to the wife in the nikahnama. She can dissolve the marriage without court intervention by notifying the Union Council, following Section 8 procedures.",
+    "answer_ur": "طلاقِ تفویض وہ طلاق کا حق ہے جو نکاح نامہ میں بیوی کو دیا جاتا ہے۔ وہ عدالت کے بغیر یونین کونسل کو مطلع کرکے شادی ختم کر سکتی ہے، دفعہ 8 کے طریقہ کار کے مطابق۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 8",
+    "category": "Talaq"
+  },
+  {
+    "id": 8,
+    "question_en": "What is Mubarat?",
+    "question_ur": "مبارات کیا ہے؟",
+    "answer_en": "Mubarat is a mutual divorce where both spouses agree to dissolve the marriage. They sign a Mutual Divorce Deed and notify the Union Council under Section 8, avoiding court proceedings.",
+    "answer_ur": "مبارات باہمی طلاق ہے جہاں دونوں میاں بیوی شادی ختم کرنے پر متفق ہوتے ہیں۔ وہ باہمی طلاق کا دستاویز پر دستخط کرتے ہیں اور دفعہ 8 کے تحت یونین کونسل کو مطلع کرتے ہیں، عدالت کے عمل سے بچتے ہوئے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 8",
+    "category": "Talaq"
+  },
+  {
+    "id": 9,
+    "question_en": "Why is a divorce certificate important?",
+    "question_ur": "طلاق کا سرٹیفکیٹ کیوں اہم ہے؟",
+    "answer_en": "A divorce certificate from the Union Council proves legal dissolution, preventing issues like bigamy, zina charges, or disputes over maintenance, haq mehr, or paternity.",
+    "answer_ur": "یونین کونسل سے طلاق کا سرٹیفکیٹ قانونی طور پر شادی کے خاتمے کا ثبوت دیتا ہے، جس سے دو شادی، زنا کے الزامات، یا نان و نفقہ، حق مہر، یا اولاد کے تنازعات سے بچا جا سکتا ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 10,
+    "question_en": "What penalties apply for not notifying the Union Council of talaq?",
+    "question_ur": "طلاق کا نوٹس یونین کونسل کو نہ دینے کی کیا سزا ہے؟",
+    "answer_en": "Failure to notify the Union Council of talaq can result in up to one year of simple imprisonment or a fine of up to Rs. 5000, as per Section 7.",
+    "answer_ur": "طلاق کا نوٹس یونین کونسل کو نہ دینے پر ایک سال تک سادہ قید یا 5000 روپے تک جرمانہ ہو سکتا ہے، جیسا کہ دفعہ 7 میں ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 11,
+    "question_en": "What is khula in Pakistan?",
+    "question_ur": "پاکستان میں خلع کیا ہے؟",
+    "answer_en": "Khula is the wife-initiated dissolution of marriage. If not delegated divorce rights, she files a suit in Family Court, stating she cannot live with her husband within Islamic limits.",
+    "answer_ur": "خلع بیوی کی طرف سے شادی کا خاتمہ ہے۔ اگر طلاق کا حق تفویض نہ ہو تو وہ فیملی کورٹ میں مقدمہ دائر کرتی ہے، یہ بیان کرتے ہوئے کہ وہ اسلامی حدود میں شوہر کے ساتھ نہیں رہ سکتی۔",
+    "law_reference": "West Pakistan Family Courts Act 1964",
+    "category": "Khula"
+  },
+  {
+    "id": 12,
+    "question_en": "What are the grounds for khula?",
+    "question_ur": "خلع کے کیا اسباب ہیں؟",
+    "answer_en": "Grounds for khula include desertion for four years, failure to maintain for two years, polygamy without legal procedures, imprisonment for seven years, cruelty, or other valid Muslim law grounds.",
+    "answer_ur": "خلع کے اسباب میں چار سال تک ترک، دو سال تک نان و نفقہ نہ دینا، قانونی طریقہ کار کے بغیر کثیر الزوجات، سات سال قید، ظلم، یا مسلم قانون کے دیگر جائز اسباب شامل ہیں۔",
+    "law_reference": "Dissolution of Muslim Marriages Act 1939",
+    "category": "Khula"
+  },
+  {
+    "id": 13,
+    "question_en": "Does khula require the husband’s consent?",
+    "question_ur": "کیا خلع کے لیے شوہر کی رضامندی ضروری ہے؟",
+    "answer_en": "No, khula can be granted without the husband’s consent if the wife forgoes financial rights or proves valid grounds, as per the Dissolution of Muslim Marriages Act 1939.",
+    "answer_ur": "نہیں، اگر بیوی مالی حقوق چھوڑ دے یا جائز اسباب ثابت کرے تو شوہر کی رضامندی کے بغیر خلع دی جا سکتی ہے، جیسا کہ ڈسولیوشن آف مسلم میریجز ایکٹ 1939 میں ہے۔",
+    "law_reference": "Dissolution of Muslim Marriages Act 1939",
+    "category": "Khula"
+  },
+  {
+    "id": 14,
+    "question_en": "What is zar-i-khula in khula cases?",
+    "question_ur": "خلع کے مقدمات میں زرِ خلع کیا ہے؟",
+    "answer_en": "Zar-i-khula is the return of haq mehr or other benefits by the wife to the husband, as decided by the Family Court, to finalize khula. Gifts from the husband’s family are exempt.",
+    "answer_ur": "زرِ خلع وہ حق مہر یا دیگر فوائد ہیں جو بیوی شوہر کو واپس کرتی ہے، جیسا کہ فیملی کورٹ فیصلہ کرتی ہے، خلع کو حتمی کرنے کے لیے۔ شوہر کے خاندان کے تحائف مستثنیٰ ہیں۔",
+    "law_reference": "West Pakistan Family Courts Act 1964",
+    "category": "Khula"
+  },
+  {
+    "id": 15,
+    "question_en": "What is the role of the Family Court in khula?",
+    "question_ur": "خلع میں فیملی کورٹ کا کیا کردار ہے؟",
+    "answer_en": "The Family Court hears khula suits, attempts reconciliation, and grants khula if grounds are valid, possibly ordering the wife to return up to 50% of deferred dower or 25% of prompt dower.",
+    "answer_ur": "فیملی کورٹ خلع کے مقدمات کی سماعت کرتی ہے، مصالحت کی کوشش کرتی ہے، اور اگر اسباب درست ہوں تو خلع دیتی ہے، ممکنہ طور پر بیوی کو مؤخر مہر کا 50 فیصد یا فوری مہر کا 25 فیصد واپس کرنے کا حکم دیتی ہے۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 10",
+    "category": "Khula"
+  },
+  {
+    "id": 16,
+    "question_en": "What is a Nikah Nama?",
+    "question_ur": "نکاح نامہ کیا ہے؟",
+    "answer_en": "A Nikah Nama is a legal marriage contract outlining the rights and obligations of the bride and groom, including mahr and possibly the wife’s delegated divorce right.",
+    "answer_ur": "نکاح نامہ ایک قانونی شادی کا معاہدہ ہے جو دلہا اور دلہن کے حقوق و فرائض بیان کرتا ہے، بشمول مہر اور ممکنہ طور پر بیوی کا تفویض کردہ طلاق کا حق۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 5",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 17,
+    "question_en": "Why is Nikah Nama registration mandatory?",
+    "question_ur": "نکاح نامہ کی رجسٹریشن کیوں لازمی ہے؟",
+    "answer_en": "Registration of the Nikah Nama is mandatory under Section 5 of the Muslim Family Laws Ordinance 1961 to ensure legal recognition of the marriage and resolve disputes.",
+    "answer_ur": "نکاح نامہ کی رجسٹریشن مسلم فیملی لاز آرڈیننس 1961 کی دفعہ 5 کے تحت لازمی ہے تاکہ شادی کی قانونی شناخت ہو اور تنازعات حل ہوں۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 5",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 18,
+    "question_en": "What is the delegated right of divorce in a Nikah Nama?",
+    "question_ur": "نکاح نامہ میں طلاق کا تفویض کردہ حق کیا ہے؟",
+    "answer_en": "The delegated right allows the wife to dissolve the marriage without court intervention, as specified in the Nikah Nama, under Section 8 of the Muslim Family Laws Ordinance 1961.",
+    "answer_ur": "تفویض کردہ حق بیوی کو عدالت کے بغیر شادی ختم کرنے کی اجازت دیتا ہے، جیسا کہ نکاح نامہ میں بیان کیا گیا ہے، مسلم فیملی لاز آرڈیننس 1961 کی دفعہ 8 کے تحت۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 8",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 19,
+    "question_en": "What happens if the delegated divorce right is deleted from the Nikah Nama?",
+    "question_ur": "اگر نکاح نامہ سے طلاق کا تفویض کردہ حق ہٹایا جائے تو کیا ہوتا ہے؟",
+    "answer_en": "If the delegated divorce right is deleted, the wife must seek khula through the Family Court, as she cannot dissolve the marriage unilaterally without court approval.",
+    "answer_ur": "اگر طلاق کا تفویض کردہ حق ہٹایا جائے تو بیوی کو فیملی کورٹ کے ذریعے خلع مانگنا ہوگا، کیونکہ وہ عدالت کی منظوری کے بغیر یکطرفہ طور پر شادی ختم نہیں کر سکتی۔",
+    "law_reference": "West Pakistan Family Courts Act 1964",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 20,
+    "question_en": "Who registers a Nikah Nama?",
+    "question_ur": "نکاح نامہ کون رجسٹر کرتا ہے؟",
+    "answer_en": "A Nikah Registrar, licensed by the Union Council, registers the Nikah Nama. Marriages not solemnized by the registrar must be reported to them for registration.",
+    "answer_ur": "یونین کونسل سے лиценس یافتہ نکاح رجسٹرار نکاح نامہ رجسٹر کرتا ہے۔ رجسٹرار کے ذریعے نہ ہونے والی شادیوں کو انہیں رجسٹریشن کے لیے رپورٹ کرنا ہوتا ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 5",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 21,
+    "question_en": "What is maintenance in family law?",
+    "question_ur": "فیملی قانون میں نان و نفقہ کیا ہے؟",
+    "answer_en": "Maintenance is the financial support a husband must provide to his wife and children. If he fails, the wife can apply to the Family Court for a maintenance order.",
+    "answer_ur": "نان و نفقہ وہ مالی امداد ہے جو شوہر کو اپنی بیوی اور بچوں کو دینا ہوتی ہے۔ اگر وہ ناکام ہو تو بیوی فیملی کورٹ سے نان و نفقہ کا حکم مانگ سکتی ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 9",
+    "category": "Maintenance"
+  },
+  {
+    "id": 22,
+    "question_en": "How is maintenance enforced?",
+    "question_ur": "نان و نفقہ کیسے نافذ کیا جاتا ہے؟",
+    "answer_en": "If maintenance is not paid within the court-specified time, the Family Court can recover it as arrears of land revenue, as per Section 9 of the Muslim Family Laws Ordinance 1961.",
+    "answer_ur": "اگر نان و نفقہ عدالت کے مقررہ وقت میں ادا نہ ہو تو فیملی کورٹ اسے بقایا جات زمینی آمدن کے طور پر وصول کر سکتی ہے، مسلم فیملی لاز آرڈیننس 1961 کی دفعہ 9 کے مطابق۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 9",
+    "category": "Maintenance"
+  },
+  {
+    "id": 23,
+    "question_en": "What is interim maintenance?",
+    "question_ur": "عبوری نان و نفقہ کیا ہے؟",
+    "answer_en": "Interim maintenance is a temporary monthly amount fixed by the Family Court on the defendant’s first appearance, payable within 14 days, to support the wife or child during the suit.",
+    "answer_ur": "عبوری نان و نفقہ وہ عارضی ماہانہ رقم ہے جو فیملی کورٹ مدعا علیہ کی پہلی پیشی پر طے کرتی ہے، جو مقدمے کے دوران بیوی یا بچے کی مدد کے لیے 14 دنوں میں ادا کی جاتی ہے۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 17A",
+    "category": "Maintenance"
+  },
+  {
+    "id": 24,
+    "question_en": "What happens if interim maintenance is not paid?",
+    "question_ur": "اگر عبوری نان و نفقہ ادا نہ کیا جائے تو کیا ہوتا ہے؟",
+    "answer_en": "If interim maintenance is not paid within 14 days of each month, the defendant’s defense is struck off, and the Family Court decrees the maintenance suit based on the plaint and supporting documents.",
+    "answer_ur": "اگر عبوری نان و نفقہ ہر ماہ 14 دنوں کے اندر ادا نہ کیا جائے تو مدعا علیہ کی دفاع ختم ہو جاتی ہے، اور فیملی کورٹ دعویٰ اور معاون دستاویزات کی بنیاد پر نان و نفقہ کا فیصلہ کرتی ہے۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 17A",
+    "category": "Maintenance"
+  },
+  {
+    "id": 25,
+    "question_en": "Can maintenance amounts increase over time?",
+    "question_ur": "کیا نان و نفقہ کی رقم وقت کے ساتھ بڑھ سکتی ہے؟",
+    "answer_en": "Yes, the Family Court may prescribe an annual increase in maintenance. If not specified, maintenance automatically increases by 10% each year under Section 17A.",
+    "answer_ur": "ہاں، فیملی کورٹ نان و نفقہ میں سالانہ اضافہ طے کر سکتی ہے۔ اگر نہیں طے کیا گیا تو دفعہ 17A کے تحت نان و نفقہ ہر سال خودکار طور پر 10 فیصد بڑھتا ہے۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 17A",
+    "category": "Maintenance"
+  },
+  {
+    "id": 26,
+    "question_en": "How does the Family Court determine maintenance amounts?",
+    "question_ur": "فیملی کورٹ نان و نفقہ کی رقم کیسے طے کرتی ہے؟",
+    "answer_en": "The Family Court may summon documentary evidence from organizations to assess the defendant’s estate and resources, ensuring a fair maintenance amount under Section 17A.",
+    "answer_ur": "فیملی کورٹ مدعا علیہ کی جائیداد اور وسائل کا جائزہ لینے کے لیے تنظیموں سے دستاویزی ثبوت طلب کر سکتی ہے، تاکہ دفعہ 17A کے تحت مناسب نان و نفقہ کی رقم طے ہو۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 17A",
+    "category": "Maintenance"
+  },
+  {
+    "id": 27,
+    "question_en": "Can a wife claim maintenance during a pending divorce suit?",
+    "question_ur": "کیا بیوی طلاق کے زیر التوا مقدمے کے دوران نان و نفقہ مانگ سکتی ہے؟",
+    "answer_en": "Yes, a wife can claim interim maintenance during a pending divorce suit, fixed by the Family Court on the defendant’s first appearance, as per Section 17A.",
+    "answer_ur": "ہاں، بیوی طلاق کے زیر التوا مقدمے کے دوران عبوری نان و نفقہ مانگ سکتی ہے، جو فیملی کورٹ مدعا علیہ کی پہلی پیشی پر طے کرتی ہے، دفعہ 17A کے مطابق۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 17A",
+    "category": "Maintenance"
+  },
+  {
+    "id": 28,
+    "question_en": "What is custody of children in family law?",
+    "question_ur": "فیملی قانون میں بچوں کی تحویل کیا ہے؟",
+    "answer_en": "Custody refers to the legal right to care for and control a child after divorce. Family Courts decide custody based on the child’s welfare under the Guardians and Wards Act 1890.",
+    "answer_ur": "تحویل طلاق کے بعد بچے کی دیکھ بھال اور کنٹرول کا قانونی حق ہے۔ فیملی کورٹس گارڈینز اینڈ وارڈز ایکٹ 1890 کے تحت بچے کی فلاح کی بنیاد پر تحویل کا فیصلہ کرتی ہیں۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Guardians and Wards Act 1890",
+    "category": "Custody"
+  },
+  {
+    "id": 29,
+    "question_en": "How does the Family Court decide custody cases?",
+    "question_ur": "فیملی کورٹ تحویل کے مقدمات کا فیصلہ کیسے کرتی ہے؟",
+    "answer_en": "The Family Court considers the child’s welfare, including age, gender, and parental suitability, following procedures in the Guardians and Wards Act 1890.",
+    "answer_ur": "فیملی کورٹ بچے کی فلاح کو مدنظر رکھتی ہے، بشمول عمر، جنس، اور والدین کی مناسبیت، گارڈینز اینڈ وارڈز ایکٹ 1890 کے طریقہ کار کے مطابق۔",
+    "law_reference": "Guardians and Wards Act 1890",
+    "category": "Custody"
+  },
+  {
+    "id": 30,
+    "question_en": "Can parents get visitation rights after custody is decided?",
+    "question_ur": "کیا تحویل کے فیصلے کے بعد والدین کو ملاقات کا حق مل سکتا ہے؟",
+    "answer_en": "Yes, Family Courts can grant visitation rights to the non-custodial parent to meet their children, as specified in the Schedule of the West Pakistan Family Courts Act 1964.",
+    "answer_ur": "ہاں، فیملی کورٹس غیر تحویلی والدین کو بچوں سے ملاقات کا حق دے سکتی ہیں، جیسا کہ ویسٹ پاکستان فیملی کورٹس ایکٹ 1964 کے شیڈول میں بیان کیا گیا ہے۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Schedule Part I",
+    "category": "Custody"
+  },
+  {
+    "id": 31,
+    "question_en": "What factors influence custody decisions?",
+    "question_ur": "تحویل کے فیصلوں پر کیا عوامل اثر انداز ہوتے ہیں؟",
+    "answer_en": "Factors include the child’s age, gender, welfare, parents’ financial and emotional stability, and living conditions, as per the Guardians and Wards Act 1890.",
+    "answer_ur": "عوامل میں بچے کی عمر، جنس، فلاح، والدین کی مالی اور جذباتی استحکام، اور رہائشی حالات شامل ہیں، جیسا کہ گارڈینز اینڈ وارڈز ایکٹ 1890 میں ہے۔",
+    "law_reference": "Guardians and Wards Act 1890",
+    "category": "Custody"
+  },
+  {
+    "id": 32,
+    "question_en": "Can custody orders be modified?",
+    "question_ur": "کیا تحویل کے احکامات میں ترمیم کی جا سکتی ہے؟",
+    "answer_en": "Yes, custody orders can be modified by the Family Court if there are significant changes in circumstances affecting the child’s welfare, under the Guardians and Wards Act 1890.",
+    "answer_ur": "ہاں، اگر بچے کی فلاح کو متاثر کرنے والے حالات میں نمایاں تبدیلیاں ہوں تو فیملی کورٹ تحویل کے احکامات میں ترمیم کر سکتی ہے، گارڈینز اینڈ وارڈز ایکٹ 1890 کے تحت۔",
+    "law_reference": "Guardians and Wards Act 1890",
+    "category": "Custody"
+  },
+  {
+    "id": 33,
+    "question_en": "What is the role of the Family Court in divorce cases?",
+    "question_ur": "طلاق کے مقدمات میں فیملی کورٹ کا کیا کردار ہے؟",
+    "answer_en": "Family Courts have exclusive jurisdiction to hear divorce cases, including khula and mutual divorce, attempt reconciliation, and issue decrees under the West Pakistan Family Courts Act 1964.",
+    "answer_ur": "فیملی کورٹس کو طلاق کے مقدمات، بشمول خلع اور باہمی طلاق، کی سماعت کا خصوصی اختیار ہے، مصالحت کی کوشش کرتی ہیں، اور ویسٹ پاکستان فیملی کورٹس ایکٹ 1964 کے تحت فیصلے جاری کرتی ہیں۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 5",
+    "category": "Family Court"
+  },
+  {
+    "id": 34,
+    "question_en": "What is pre-trial reconciliation in Family Court?",
+    "question_ur": "فیملی کورٹ میں مقدمے سے پہلے مصالحت کیا ہے؟",
+    "answer_en": "At the pre-trial stage, the Family Court ascertains points of controversy and attempts compromise between parties to resolve disputes amicably, as per Section 10.",
+    "answer_ur": "مقدمے سے پہلے کے مرحلے پر، فیملی کورٹ تنازعات کے نکات کی تصدیق کرتی ہے اور دفعہ 10 کے تحت فریقین کے درمیان مصالحت کی کوشش کرتی ہے تاکہ تنازعہ دوستانہ طور پر حل ہو۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 10",
+    "category": "Family Court"
+  },
+  {
+    "id": 35,
+    "question_en": "How is evidence recorded in Family Court?",
+    "question_ur": "فیملی کورٹ میں ثبوت کیسے ریکارڈ کیے جاتے ہیں؟",
+    "answer_en": "The Family Court examines witnesses, records their statements (possibly via audio/video), and allows examination by parties, as per Section 11 of the West Pakistan Family Courts Act 1964.",
+    "answer_ur": "فیملی کورٹ گواہوں کی جانچ کرتی ہے، ان کے بیانات ریکارڈ کرتی ہے (ممکنہ طور پر آڈیو/ویڈیو کے ذریعے)، اور فریقین کو جانچ کی اجازت دیتی ہے، ویسٹ پاکستان فیملی کورٹس ایکٹ 1964 کی دفعہ 11 کے مطابق۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 11",
+    "category": "Family Court"
+  },
+  {
+    "id": 36,
+    "question_en": "Can Family Court cases be appealed?",
+    "question_ur": "کیا فیملی کورٹ کے مقدمات کی اپیل کی جا سکتی ہے؟",
+    "answer_en": "Yes, decisions are appealable to the High Court (if presided by a District Judge) or District Court (other cases), except for certain decrees like dissolution or maintenance below Rs. 5000, under Section 14.",
+    "answer_ur": "ہاں، فیصلے ہائی کورٹ (اگر ڈسٹرکٹ جج صدارت کرے) یا ڈسٹرکٹ کورٹ (دیگر مقدمات) میں اپیل کیے جا سکتے ہیں، سوائے بعض فیصلوں جیسے کہ تحلیل یا 5000 روپے سے کم نان و نفقہ، دفعہ 14 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 14",
+    "category": "Family Court"
+  },
+  {
+    "id": 37,
+    "question_en": "What is the time limit for disposing of Family Court cases?",
+    "question_ur": "فیملی کورٹ کے مقدمات کے تصفیہ کی وقت کی حد کیا ہے؟",
+    "answer_en": "Family Courts must dispose of cases, including divorce suits, within six months from institution, or parties can seek High Court directions, as per Section 12A.",
+    "answer_ur": "فیملی کورٹس کو مقدمات، بشمول طلاق کے دعووں، کے آغاز سے چھ ماہ کے اندر تصفیہ کرنا ہوتا ہے، ورنہ فریقین ہائی کورٹ سے ہدایات مانگ سکتے ہیں، دفعہ 12A کے مطابق۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 12A",
+    "category": "Family Court"
+  },
+  {
+    "id": 38,
+    "question_en": "What is restitution of conjugal rights?",
+    "question_ur": "حقوق زوجیت کی بحالی کیا ہے؟",
+    "answer_en": "Restitution of conjugal rights is a legal remedy where a spouse seeks to restore marital cohabitation. A husband can claim it in response to a wife’s suit, deemed a plaint under Section 9.",
+    "answer_ur": "حقوق زوجیت کی بحالی ایک قانونی علاج ہے جہاں ایک میاں بیوی ازدواجی ہم بستری کی بحالی مانگتا ہے۔ شوہر بیوی کے دعوے کے جواب میں اسے مانگ سکتا ہے، جو دفعہ 9 کے تحت دعویٰ سمجھا جاتا ہے۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 9",
+    "category": "Family Court"
+  },
+  {
+    "id": 39,
+    "question_en": "Can a wife claim khula in response to a restitution suit?",
+    "question_ur": "کیا بیوی حقوق زوجیت کے دعوے کے جواب میں خلع مانگ سکتی ہے؟",
+    "answer_en": "Yes, a wife can claim khula in her written statement to a restitution of conjugal rights suit, treated as a plaint, under Section 9 of the West Pakistan Family Courts Act 1964.",
+    "answer_ur": "ہاں، بیوی حقوق زوجیت کے دعوے کے جواب میں اپنے تحریری بیان میں خلع مانگ سکتی ہے، جو دفعہ 9 کے تحت دعویٰ سمجھا جاتا ہے، ویسٹ پاکستان فیملی کورٹس ایکٹ 1964 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 9",
+    "category": "Khula"
+  },
+  {
+    "id": 40,
+    "question_en": "What is the Arbitration Council in divorce proceedings?",
+    "question_ur": "طلاق کے عمل میں مصالحتی کونسل کیا ہے؟",
+    "answer_en": "The Arbitration Council, formed by the Union Council within 30 days of a talaq notice, attempts reconciliation between spouses before the divorce becomes effective, under Section 7.",
+    "answer_ur": "مصالحتی کونسل، جو یونین کونسل طلاق کے نوٹس کے 30 دنوں کے اندر بناتی ہے، طلاق کے مؤثر ہونے سے پہلے میاں بیوی کے درمیان مصالحت کی کوشش کرتی ہے، دفعہ 7 کے تحت۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 41,
+    "question_en": "What is the penalty for contracting polygamy without permission?",
+    "question_ur": "بغیر اجازت کثیر الزوجات کرنے کی کیا سزا ہے؟",
+    "answer_en": "Contracting polygamy without Arbitration Council permission requires immediate payment of the existing wife’s dower and may result in up to one year imprisonment or a Rs. 5000 fine, under Section 6.",
+    "answer_ur": "مصالحتی کونسل کی اجازت کے بغیر کثیر الزوجات کرنے پر موجودہ بیوی کا مہر فوری ادا کرنا ہوتا ہے اور ایک سال تک قید یا 5000 روپے جرمانہ ہو سکتا ہے، دفعہ 6 کے تحت۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 6",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 42,
+    "question_en": "What is dower in a Nikah Nama?",
+    "question_ur": "نکاح نامہ میں مہر کیا ہے؟",
+    "answer_en": "Dower (mahr) is the amount or property the groom agrees to give the bride, either prompt or deferred, as specified in the Nikah Nama, under Section 10 of the Muslim Family Laws Ordinance 1961.",
+    "answer_ur": "مہر وہ رقم یا جائیداد ہے جو دلہا دلہن کو دینے کا وعدہ کرتا ہے، فوری یا مؤخر، جیسا کہ نکاح نامہ میں بیان کیا گیا ہے، مسلم فیملی لاز آرڈیننس 1961 کی دفعہ 10 کے تحت۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 10",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 43,
+    "question_en": "What happens if dower details are not specified in the Nikah Nama?",
+    "question_ur": "اگر نکاح نامہ میں مہر کی تفصیلات بیان نہ ہوں تو کیا ہوتا ہے؟",
+    "answer_en": "If dower details are not specified, the entire dower is presumed payable on demand, as per Section 10 of the Muslim Family Laws Ordinance 1961.",
+    "answer_ur": "اگر مہر کی تفصیلات بیان نہ ہوں تو پورا مہر مانگنے پر ادا کرنے والا سمجھا جاتا ہے، مسلم فیملی لاز آرڈیننس 1961 کی دفعہ 10 کے مطابق۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 10",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 44,
+    "question_en": "Can a khula decree include dower repayment?",
+    "question_ur": "کیا خلع کا فیصلہ مہر کی واپسی شامل کر سکتا ہے؟",
+    "answer_en": "Yes, the Family Court may direct the wife to repay up to 50% of deferred dower or 25% of prompt dower as zar-i-khula in a khula decree, under Section 10.",
+    "answer_ur": "ہاں، فیملی کورٹ خلع کے فیصلے میں بیوی کو مؤخر مہر کا 50 فیصد یا فوری مہر کا 25 فیصد زرِ خلع کے طور پر واپس کرنے کا حکم دے سکتی ہے، دفعہ 10 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 10",
+    "category": "Khula"
+  },
+  {
+    "id": 45,
+    "question_en": "What is cruelty as a ground for khula?",
+    "question_ur": "خلع کے لیے ظلم کی بنیاد کیا ہے؟",
+    "answer_en": "Cruelty includes physical or mental mistreatment, unequal treatment of co-wives, or other abusive behavior, as a valid ground for khula under the Dissolution of Muslim Marriages Act 1939.",
+    "answer_ur": "ظلم میں جسمانی یا ذہنی بدسلوکی، شریک بیویوں کے ساتھ غیر مساوی سلوک، یا دیگر بدسلوکی شامل ہے، جو ڈسولیوشن آف مسلم میریجز ایکٹ 1939 کے تحت خلع کی جائز بنیاد ہے۔",
+    "law_reference": "Dissolution of Muslim Marriages Act 1939",
+    "category": "Khula"
+  },
+  {
+    "id": 46,
+    "question_en": "Can a wife seek khula due to the husband’s impotence?",
+    "question_ur": "کیا بیوی شوہر کی نامردی کی وجہ سے خلع مانگ سکتی ہے؟",
+    "answer_en": "Yes, a husband’s continued impotence from the time of marriage is a valid ground for khula under the Dissolution of Muslim Marriages Act 1939.",
+    "answer_ur": "ہاں، شادی کے وقت سے شوہر کی مسلسل نامردی ڈسولیوشن آف مسلم میریجز ایکٹ 1939 کے تحت خلع کی جائز بنیاد ہے۔",
+    "law_reference": "Dissolution of Muslim Marriages Act 1939",
+    "category": "Khula"
+  },
+  {
+    "id": 47,
+    "question_en": "What is the option of puberty in khula?",
+    "question_ur": "خلع میں بلوغت کا اختیار کیا ہے؟",
+    "answer_en": "A wife contracted into marriage before age 16 by a guardian can repudiate the marriage before 18, if unconsummated, as a ground for khula under the Dissolution of Muslim Marriages Act 1939.",
+    "answer_ur": "16 سال سے کم عمر میں سرپرست کے ذریعے شادی کی گئی بیوی 18 سال سے پہلے شادی کو مسترد کر سکتی ہے، اگر غیر مکمل ہو، ڈسولیوشن آف مسلم میریجز ایکٹ 1939 کے تحت خلع کی بنیاد کے طور پر۔",
+    "law_reference": "Dissolution of Muslim Marriages Act 1939",
+    "category": "Khula"
+  },
+  {
+    "id": 48,
+    "question_en": "What is the role of witnesses in Family Court?",
+    "question_ur": "فیملی کورٹ میں گواہوں کا کیا کردار ہے؟",
+    "answer_en": "Witnesses provide evidence in their own words, subject to examination by parties. The court may summon witnesses if their presence is necessary, under Section 11.",
+    "answer_ur": "گواہ اپنے الفاظ میں ثبوت دیتے ہیں، جو فریقین کی جانچ کے تابع ہوتے ہیں۔ عدالت گواہوں کو طلب کر سکتی ہے اگر ان کی موجودگی ضروری ہو، دفعہ 11 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 11",
+    "category": "Family Court"
+  },
+  {
+    "id": 49,
+    "question_en": "Can a Family Court issue summons for witnesses?",
+    "question_ur": "کیا فیملی کورٹ گواہوں کے لیے سمن جاری کر سکتی ہے؟",
+    "answer_en": "Yes, a Family Court can issue summons for witnesses to appear or produce documents, but may refuse if it causes unreasonable delay or expense, under Section 15.",
+    "answer_ur": "ہاں، فیملی کورٹ گواہوں کو پیش ہونے یا دستاویزات پیش کرنے کے لیے سمن جاری کر سکتی ہے، لیکن اگر یہ غیر معقول تاخیر یا خرچ کا باعث ہو تو انکار کر سکتی ہے، دفعہ 15 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 15",
+    "category": "Family Court"
+  },
+  {
+    "id": 50,
+    "question_en": "What is contempt of Family Court?",
+    "question_ur": "فیملی کورٹ کی توہین کیا ہے؟",
+    "answer_en": "Contempt includes insulting the court, interrupting proceedings, using abusive language, or refusing to answer questions, punishable by a fine up to Rs. 2000, under Section 16.",
+    "answer_ur": "توہین میں عدالت کی توہین، کارروائی میں خلل، نازیبا زبان کا استعمال، یا سوالات کے جواب دینے سے انکار شامل ہے، جس کی سزا 2000 روپے تک جرمانہ ہے، دفعہ 16 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 16",
+    "category": "Family Court"
+  },
+  {
+    "id": 51,
+    "question_en": "Can a pardah nashin lady appear through an agent in Family Court?",
+    "question_ur": "کیا پردہ نشین خاتون فیملی کورٹ میں ایجنٹ کے ذریعے پیش ہو سکتی ہے؟",
+    "answer_en": "Yes, a pardah nashin lady can be represented by an authorized agent in Family Court proceedings, except as a witness, under Section 18.",
+    "answer_ur": "ہاں، پردہ نشین خاتون فیملی کورٹ کی کارروائی میں گواہ کے علاوہ مجاز ایجنٹ کے ذریعے نمائندگی کر سکتی ہے، دفعہ 18 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 18",
+    "category": "Family Court"
+  },
+  {
+    "id": 52,
+    "question_en": "What is the court fee for Family Court suits?",
+    "question_ur": "فیملی کورٹ کے دعووں کے لیے عدالتی فیس کیا ہے؟",
+    "answer_en": "The court fee for any plaint or appeal in Family Court is Rs. 15, as per Section 19 of the West Pakistan Family Courts Act 1964.",
+    "answer_ur": "فیملی کورٹ میں کسی دعویٰ یا اپیل کے لیے عدالتی فیس 15 روپے ہے، ویسٹ پاکستان فیملی کورٹس ایکٹ 1964 کی دفعہ 19 کے مطابق۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 19",
+    "category": "Family Court"
+  },
+  {
+    "id": 53,
+    "question_en": "What is the procedure for filing a khula suit?",
+    "question_ur": "خلع کا دعویٰ دائر کرنے کا طریقہ کار کیا ہے؟",
+    "answer_en": "The wife files a plaint in Family Court stating she cannot live with her husband within Islamic limits, includes witness details, and submits documents, as per Section 7.",
+    "answer_ur": "بیوی فیملی کورٹ میں دعویٰ دائر کرتی ہے کہ وہ اسلامی حدود میں شوہر کے ساتھ نہیں رہ سکتی، گواہوں کی تفصیلات شامل کرتی ہے، اور دستاویزات جمع کرتی ہے، دفعہ 7 کے مطابق۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 7",
+    "category": "Khula"
+  },
+  {
+    "id": 54,
+    "question_en": "What documents are required for a khula suit?",
+    "question_ur": "خلع کے دعوے کے لیے کون سی دستاویزات درکار ہیں؟",
+    "answer_en": "The plaint must include a schedule of witnesses, their addresses, and relevant documents in the wife’s possession or a list of documents not in her possession, under Section 7.",
+    "answer_ur": "دعویٰ میں گواہوں کا شیڈول، ان کے پتے، اور بیوی کے قبضے میں موجود متعلقہ دستاویزات یا غیر قبضے میں دستاویزات کی فہرست شامل ہونی چاہیے، دفعہ 7 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 7",
+    "category": "Khula"
+  },
+  {
+    "id": 55,
+    "question_en": "Can a khula suit include other claims?",
+    "question_ur": "کیا خلع کا دعویٰ دیگر دعووں کو شامل کر سکتا ہے؟",
+    "answer_en": "Yes, a khula suit may include claims for dowry, maintenance, dower, personal property, custody, and visitation rights, as per Section 7.",
+    "answer_ur": "ہاں، خلع کا دعویٰ جہیز، نان و نفقہ، مہر، ذاتی جائیداد، تحویل، اور ملاقات کے حقوق کے دعووں کو شامل کر سکتا ہے، دفعہ 7 کے مطابق۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 7",
+    "category": "Khula"
+  },
+  {
+    "id": 56,
+    "question_en": "What is the time limit for submitting a written statement in Family Court?",
+    "question_ur": "فیملی کورٹ میں تحریری بیان جمع کرنے کی وقت کی حد کیا ہے؟",
+    "answer_en": "The defendant must submit a written statement on the date fixed (within 15 days of the plaint), or within an additional 15 days for sufficient reasons, under Section 9.",
+    "answer_ur": "مدعا علیہ کو مقررہ تاریخ (دعویٰ کے 15 دنوں کے اندر) پر تحریری بیان جمع کرنا ہوتا ہے، یا کافی وجوہات کے لیے مزید 15 دنوں کے اندر، دفعہ 9 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 9",
+    "category": "Family Court"
+  },
+  {
+    "id": 57,
+    "question_en": "What happens if the defendant fails to appear in Family Court?",
+    "question_ur": "اگر مدعا علیہ فیملی کورٹ میں پیش نہ ہو تو کیا ہوتا ہے؟",
+    "answer_en": "If the defendant is duly served but fails to appear, the court may proceed ex parte. If service is not proved, fresh summons are issued, under Section 9.",
+    "answer_ur": "اگر مدعا علیہ کو مناسب طور پر نوٹس دیا گیا لیکن وہ پیش نہ ہو تو عدالت ایکس پارٹے کارروائی کر سکتی ہے۔ اگر نوٹس ثابت نہ ہو تو نیا سمن جاری کیا جاتا ہے، دفعہ 9 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 9",
+    "category": "Family Court"
+  },
+  {
+    "id": 58,
+    "question_en": "Can an ex parte decree be set aside in Family Court?",
+    "question_ur": "کیا فیملی کورٹ میں ایکس پارٹے فیصلہ منسوخ کیا جا سکتا ہے؟",
+    "answer_en": "Yes, the defendant can apply within 30 days of the ex parte decree’s notice to set it aside, proving non-service or sufficient cause, under Section 9.",
+    "answer_ur": "ہاں، مدعا علیہ ایکس پارٹے فیصلے کے نوٹس کے 30 دنوں کے اندر اسے منسوخ کرنے کی درخواست دے سکتا ہے، غیر نوٹس یا کافی وجہ ثابت کرتے ہوئے، دفعہ 9 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 9",
+    "category": "Family Court"
+  },
+  {
+    "id": 59,
+    "question_en": "What is the procedure for talaq if the wife is pregnant?",
+    "question_ur": "اگر بیوی حاملہ ہو تو طلاق کا طریقہ کار کیا ہے؟",
+    "answer_en": "If the wife is pregnant, talaq is not effective until the pregnancy ends plus the 90-day iddat period, as per Section 7 of the Muslim Family Laws Ordinance 1961.",
+    "answer_ur": "اگر بیوی حاملہ ہو تو طلاق حمل کے خاتمے اور 90 دن کی عدت کی مدت تک مؤثر نہیں ہوتی، مسلم فیملی لاز آرڈیننس 1961 کی دفعہ 7 کے مطابق۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 60,
+    "question_en": "Can a talaq notice be served through family members?",
+    "question_ur": "کیا طلاق کا نوٹس خاندان کے افراد کے ذریعے دیا جا سکتا ہے؟",
+    "answer_en": "Yes, a talaq notice can be served through the wife’s father, mother, adult brother, or sister with Union Council permission, under Section 7.",
+    "answer_ur": "ہاں، طلاق کا نوٹس بیوی کے والد، والدہ، بالغ بھائی، یا بہن کے ذریعے یونین کونسل کی اجازت سے دیا جا سکتا ہے، دفعہ 7 کے تحت۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 61,
+    "question_en": "What is the role of the Union Council in divorce?",
+    "question_ur": "طلاق میں یونین کونسل کا کیا کردار ہے؟",
+    "answer_en": "The Union Council receives talaq or delegated divorce notices, forms an Arbitration Council for reconciliation, and issues divorce certificates after the iddat period, under Sections 7 and 8.",
+    "answer_ur": "یونین کونسل طلاق یا تفویض کردہ طلاق کے نوٹس وصول کرتی ہے، مصالحت کے لیے مصالحتی کونسل بناتی ہے، اور عدت کی مدت کے بعد طلاق کے سرٹیفکیٹ جاری کرتی ہے، دفعات 7 اور 8 کے تحت۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Sections 7, 8",
+    "category": "Talaq"
+  },
+  {
+    "id": 62,
+    "question_en": "Can a wife remarry her husband after talaq?",
+    "question_ur": "کیا بیوی طلاق کے بعد اپنے شوہر سے دوبارہ شادی کر سکتی ہے؟",
+    "answer_en": "Yes, a wife can remarry her husband after talaq without an intervening marriage, unless it’s the third talaq, under Section 7 of the Muslim Family Laws Ordinance 1961.",
+    "answer_ur": "ہاں، بیوی طلاق کے بعد اپنے شوہر سے بغیر درمیانی شادی کے دوبارہ شادی کر سکتی ہے، سوائے تیسری طلاق کے، مسلم فیملی لاز آرڈیننس 1961 کی دفعہ 7 کے تحت۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 63,
+    "question_en": "What is the penalty for non-registration of a marriage?",
+    "question_ur": "شادی کی غیر رجسٹریشن کی کیا سزا ہے؟",
+    "answer_en": "Non-registration of a marriage is punishable by up to three months imprisonment or a Rs. 1000 fine, or both, under Section 5 of the Muslim Family Laws Ordinance 1961.",
+    "answer_ur": "شادی کی غیر رجسٹریشن کی سزا تین ماہ تک قید یا 1000 روپے جرمانہ، یا دونوں ہے، مسلم فیملی لاز آرڈیننس 1961 کی دفعہ 5 کے تحت۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 5",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 64,
+    "question_en": "Can a Family Court pass interim orders?",
+    "question_ur": "کیا فیملی کورٹ عبوری احکامات جاری کر سکتی ہے؟",
+    "answer_en": "Yes, a Family Court can pass interim orders to preserve property in dispute or ensure decree satisfaction, under Section 21A of the West Pakistan Family Courts Act 1964.",
+    "answer_ur": "ہاں، فیملی کورٹ تنازعہ میں جائیداد کو محفوظ رکھنے یا فیصلے کی اطمینان کے لیے عبوری احکامات جاری کر سکتی ہے، ویسٹ پاکستان فیملی کورٹس ایکٹ 1964 کی دفعہ 21A کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 21A",
+    "category": "Family Court"
+  },
+  {
+    "id": 65,
+    "question_en": "What is the process for Christian divorce in Pakistan?",
+    "question_ur": "پاکستان میں عیسائی طلاق کا عمل کیا ہے؟",
+    "answer_en": "Christian divorce is governed by the Divorce Act 1869. A husband or wife can petition for dissolution on grounds like adultery, cruelty, or desertion, filed in a court where the petitioner resides, under Sections 10 and 18.",
+    "answer_ur": "عیسائی طلاق ڈیورس ایکٹ 1869 کے تحت ہوتی ہے۔ شوہر یا بیوی زنا، ظلم، یا ترک جیسے اسباب پر تحلیل کے لیے درخواست دے سکتے ہیں، درخواست دہندہ کے رہائشی عدالت میں دائر کی جاتی ہے، دفعات 10 اور 18 کے تحت۔",
+    "law_reference": "Divorce Act 1869, Sections 10, 18",
+    "category": "Christian Divorce"
+  },
+  {
+    "id": 66,
+    "question_en": "What grounds can a Christian wife use for divorce?",
+    "question_ur": "عیسائی بیوی طلاق کے لیے کون سے اسباب استعمال کر سکتی ہے؟",
+    "answer_en": "A Christian wife can seek divorce for adultery, cruelty, desertion for two years, or conversion to another religion by the husband, under Section 10 of the Divorce Act 1869.",
+    "answer_ur": "عیسائی بیوی زنا، ظلم، دو سال تک ترک، یا شوہر کے دوسرے مذہب میں تبدیل ہونے کی وجہ سے طلاق مانگ سکتی ہے، ڈیورس ایکٹ 1869 کی دفعہ 10 کے تحت۔",
+    "law_reference": "Divorce Act 1869, Section 10",
+    "category": "Christian Divorce"
+  },
+  {
+    "id": 67,
+    "question_en": "Can a Christian husband claim damages in divorce?",
+    "question_ur": "کیا عیسائی شوہر طلاق میں ہرجانہ مانگ سکتا ہے؟",
+    "answer_en": "Yes, a Christian husband can claim damages from an adulterer in a divorce suit, as per Section 34 of the Divorce Act 1869.",
+    "answer_ur": "ہاں، عیسائی شوہر طلاق کے دعوے میں زانی سے ہرجانہ مانگ سکتا ہے، ڈیورس ایکٹ 1869 کی دفعہ 34 کے مطابق۔",
+    "law_reference": "Divorce Act 1869, Section 34",
+    "category": "Christian Divorce"
+  },
+  {
+    "id": 68,
+    "question_en": "What is judicial separation under the Divorce Act 1869?",
+    "question_ur": "ڈیورس ایکٹ 1869 کے تحت عدالتی علیحدگی کیا ہے؟",
+    "answer_en": "Judicial separation allows spouses to live apart without dissolving the marriage, obtainable by either spouse on grounds like cruelty or desertion, under Section 22.",
+    "answer_ur": "عدالتی علیحدگی میاں بیوی کو شادی ختم کیے بغیر الگ رہنے کی اجازت دیتی ہے، ظلم یا ترک جیسے اسباب پر دونوں میں سے کوئی بھی حاصل کر سکتا ہے، دفعہ 22 کے تحت۔",
+    "law_reference": "Divorce Act 1869, Section 22",
+    "category": "Christian Divorce"
+  },
+  {
+    "id": 69,
+    "question_en": "Can a Christian wife get alimony during a divorce suit?",
+    "question_ur": "کیا عیسائی بیوی طلاق کے دعوے کے دوران نان و نفقہ حاصل کر سکتی ہے؟",
+    "answer_en": "Yes, a Christian wife can receive alimony pendente lite (during the suit) or permanent alimony, as ordered by the court, under Sections 36 and 37 of the Divorce Act 1869.",
+    "answer_ur": "ہاں، عیسائی بیوی دعوے کے دوران (پینڈینٹ لائیٹ) نان و نفقہ یا مستقل نان و نفقہ حاصل کر سکتی ہے، جیسا کہ عدالت حکم دے، ڈیورس ایکٹ 1869 کی دفعات 36 اور 37 کے تحت۔",
+    "law_reference": "Divorce Act 1869, Sections 36, 37",
+    "category": "Christian Divorce"
+  },
+  {
+    "id": 70,
+    "question_en": "What is the role of the Nikah Registrar?",
+    "question_ur": "نکاح رجسٹرار کا کیا کردار ہے؟",
+    "answer_en": "The Nikah Registrar, licensed by the Union Council, registers marriages and maintains records, ensuring compliance with the Muslim Family Laws Ordinance 1961, under Section 5.",
+    "answer_ur": "نکاح رجسٹرار، یونین کونسل سے лиценس یافتہ، شادیوں کو رجسٹر کرتا ہے اور ریکارڈ رکھتا ہے، مسلم فیملی لاز آرڈیننس 1961 کی دفعہ 5 کے مطابق تعمیل کو یقینی بناتا ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 5",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 71,
+    "question_en": "What is the significance of the iddat period in khula?",
+    "question_ur": "خلع میں عدت کی مدت کی کیا اہمیت ہے؟",
+    "answer_en": "The iddat period in khula (90 days from the court’s decree) allows for reconciliation and ensures the divorce is not effective until completed, under the Muslim Family Laws Ordinance 1961.",
+    "answer_ur": "خلع میں عدت کی مدت (عدالت کے فیصلے سے 90 دن) مصالحت کی اجازت دیتی ہے اور اس کے مکمل ہونے تک طلاق مؤثر نہیں ہوتی، مسلم فیملی لاز آرڈیننس 1961 کے تحت۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961",
+    "category": "Khula"
+  },
+  {
+    "id": 72,
+    "question_en": "Can a Family Court transfer cases?",
+    "question_ur": "کیا فیملی کورٹ مقدمات منتقل کر سکتی ہے؟",
+    "answer_en": "Yes, the High Court or District Court can transfer Family Court cases to another court in the same or different district, under Section 25A of the West Pakistan Family Courts Act 1964.",
+    "answer_ur": "ہاں، ہائی کورٹ یا ڈسٹرکٹ کورٹ فیملی کورٹ کے مقدمات کو ایک ہی یا مختلف ضلع کی دوسری عدالت میں منتقل کر سکتی ہے، ویسٹ پاکستان فیملی کورٹس ایکٹ 1964 کی دفعہ 25A کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 25A",
+    "category": "Family Court"
+  },
+  {
+    "id": 73,
+    "question_en": "What is the role of the Family Court in maintenance suits?",
+    "question_ur": "نان و نفقہ کے دعووں میں فیملی کورٹ کا کیا کردار ہے؟",
+    "answer_en": "The Family Court fixes interim and final maintenance, summons evidence to assess the defendant’s resources, and enforces decrees, under Sections 17A and 13.",
+    "answer_ur": "فیملی کورٹ عبوری اور حتمی نان و نفقہ طے کرتی ہے، مدعا علیہ کے وسائل کا جائزہ لینے کے لیے ثبوت طلب کرتی ہے، اور فیصلے نافذ کرتی ہے، دفعات 17A اور 13 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Sections 17A, 13",
+    "category": "Maintenance"
+  },
+  {
+    "id": 74,
+    "question_en": "Can a Family Court handle criminal offenses?",
+    "question_ur": "کیا فیملی کورٹ فوجداری جرائم سے نمٹ سکتی ہے؟",
+    "answer_en": "Yes, Family Courts can try offenses under the Muslim Family Laws Ordinance 1961 and certain Pakistan Penal Code sections where a spouse is the victim, under Section 20.",
+    "answer_ur": "ہاں، فیملی کورٹس مسلم فیملی لاز آرڈیننس 1961 اور پاکستان پینل کوڈ کے بعض دفعات کے تحت جرائم کی سماعت کر سکتی ہیں جہاں میاں بیوی متاثرہ ہو، دفعہ 20 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 20",
+    "category": "Family Court"
+  },
+  {
+    "id": 75,
+    "question_en": "What is the penalty for disobeying a Family Court summons?",
+    "question_ur": "فیملی کورٹ کے سمن کی نافرمانی کی کیا سزا ہے؟",
+    "answer_en": "Disobeying a Family Court summons can result in a fine of up to Rs. 5000, after an opportunity to explain, under Section 15.",
+    "answer_ur": "فیملی کورٹ کے سمن کی نافرمانی پر وضاحت کے موقع کے بعد 5000 روپے تک جرمانہ ہو سکتا ہے، دفعہ 15 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 15",
+    "category": "Family Court"
+  },
+  {
+    "id": 76,
+    "question_en": "Can a Family Court decree be enforced as arrears of land revenue?",
+    "question_ur": "کیا فیملی کورٹ کا فیصلہ بقایا جات زمینی آمدن کے طور پر نافذ کیا جا سکتا ہے؟",
+    "answer_en": "Yes, if a decree for money (e.g., maintenance) is not paid within 30 days, it can be recovered as arrears of land revenue, under Section 13.",
+    "answer_ur": "ہاں، اگر رقم (جیسے نان و نفقہ) کا فیصلہ 30 دنوں میں ادا نہ ہو تو اسے بقایا جات زمینی آمدن کے طور پر وصول کیا جا سکتا ہے، دفعہ 13 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 13",
+    "category": "Family Court"
+  },
+  {
+    "id": 77,
+    "question_en": "What is the role of the Family Court in child abduction cases?",
+    "question_ur": "بچوں کے اغوا کے مقدمات میں فیملی کورٹ کا کیا کردار ہے؟",
+    "answer_en": "Family Courts handle matters related to the return of a child under the Hague Convention on Civil Aspects of International Child Abduction 1980, as per the Schedule.",
+    "answer_ur": "فیملی کورٹس ہیگ کنونشن آن سول ایسیپٹس آف انٹرنیشنل چائلڈ ایبڈکشن 1980 کے تحت بچے کی واپسی سے متعلق معاملات نمٹاتی ہیں، شیڈول کے مطابق۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Schedule Part I",
+    "category": "Custody"
+  },
+  {
+    "id": 78,
+    "question_en": "Can a Family Court question a registered marriage’s validity?",
+    "question_ur": "کیا فیملی کورٹ رجسٹرڈ شادی کی قانونی حیثیت پر سوال اٹھا سکتی ہے؟",
+    "answer_en": "No, a Family Court cannot question the validity of a marriage registered under the Muslim Family Laws Ordinance 1961, under Section 23.",
+    "answer_ur": "نہیں، فیملی کورٹ مسلم فیملی لاز آرڈیننس 1961 کے تحت رجسٹرڈ شادی کی قانونی حیثیت پر سوال نہیں اٹھا سکتی، دفعہ 23 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 23",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 79,
+    "question_en": "What happens if a marriage is not registered under the Muslim Family Laws Ordinance?",
+    "question_ur": "اگر شادی مسلم فیملی لاز آرڈیننس کے تحت رجسٹرڈ نہ ہو تو کیا ہوتا ہے؟",
+    "answer_en": "The Family Court informs the Union Council of unregistered marriages solemnized under Muslim law, which may lead to penalties, under Section 24.",
+    "answer_ur": "فیملی کورٹ غیر رجسٹرڈ شادیوں کے بارے میں یونین کونسل کو مطلع کرتی ہے جو مسلم قانون کے تحت ہوئی ہوں، جس سے جرمانے ہو سکتے ہیں، دفعہ 24 کے تحت۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 24",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 80,
+    "question_en": "What is jactitation of marriage?",
+    "question_ur": "شادی کا جھوٹا دعویٰ کیا ہے؟",
+    "answer_en": "Jactitation of marriage is a suit to stop someone from falsely claiming to be married to the plaintiff, handled by Family Courts under the Schedule.",
+    "answer_ur": "شادی کا جھوٹا دعویٰ وہ دعویٰ ہے جو کسی کو مدعی سے جھوٹا شادی کا دعویٰ کرنے سے روکنے کے لیے ہے، فیملی کورٹس شیڈول کے تحت اسے نمٹاتی ہیں۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Schedule Part I",
+    "category": "Family Court"
+  },
+  {
+    "id": 81,
+    "type": "legal_summary",
+    "summary_en": "The Muslim Family Laws Ordinance 1961 regulates marriage, divorce, and polygamy in Pakistan. It mandates marriage registration, talaq notification, and arbitration for reconciliation, ensuring legal protections for spouses.",
+    "summary_ur": "مسلم فیملی لاز آرڈیننس 1961 پاکستان میں شادی، طلاق، اور کثیر الزوجات کو منظم کرتا ہے۔ یہ شادی کی رجسٹریشن، طلاق کی اطلاع، اور مصالحت کے لیے ثالثی کو لازمی قرار دیتا ہے، میاں بیوی کے لیے قانونی تحفظ یقینی بناتا ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961",
+    "category": "General"
+  },
+  {
+    "id": 82,
+    "type": "legal_summary",
+    "summary_en": "The West Pakistan Family Courts Act 1964 establishes Family Courts to handle marriage, divorce, maintenance, and custody disputes efficiently, with simplified procedures and exclusive jurisdiction.",
+    "summary_ur": "ویسٹ پاکستان فیملی کورٹس ایکٹ 1964 فیملی کورٹس قائم کرتا ہے تاکہ شادی، طلاق، نان و نفقہ، اور تحویل کے تنازعات کو موثر طریقے سے نمٹایا جائے، آسان طریقہ کار اور خصوصی اختیار کے ساتھ۔",
+    "law_reference": "West Pakistan Family Courts Act 1964",
+    "category": "Family Court"
+  },
+  {
+    "id": 83,
+    "type": "legal_summary",
+    "summary_en": "The Dissolution of Muslim Marriages Act 1939 provides grounds for khula, including cruelty, desertion, and impotence, allowing wives to seek judicial divorce without husband consent.",
+    "summary_ur": "ڈسولیوشن آف مسلم میریجز ایکٹ 1939 خلع کے اسباب فراہم کرتا ہے، بشمول ظلم، ترک، اور نامردی، بیویوں کو شوہر کی رضامندی کے بغیر عدالتی طلاق مانگنے کی اجازت دیتا ہے۔",
+    "law_reference": "Dissolution of Muslim Marriages Act 1939",
+    "category": "Khula"
+  },
+  {
+    "id": 84,
+    "type": "legal_summary",
+    "summary_en": "Talaq under the Muslim Family Laws Ordinance 1961 requires written notice to the Union Council, a 90-day iddat period, and arbitration, ensuring legal recognition and preventing bigamy.",
+    "summary_ur": "مسلم فیملی لاز آرڈیننس 1961 کے تحت طلاق کے لیے یونین کونسل کو تحریری نوٹس، 90 دن کی عدت کی مدت، اور ثالثی درکار ہے، قانونی شناخت یقینی بناتا ہے اور دو شادیوں سے روکتا ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 85,
+    "type": "legal_summary",
+    "summary_en": "The Divorce Act 1869 governs Christian divorces in Pakistan, allowing dissolution for adultery, cruelty, or desertion, with provisions for alimony and judicial separation.",
+    "summary_ur": "ڈیورس ایکٹ 1869 پاکستان میں عیسائی طلاقوں کو کنٹرول کرتا ہے، زنا، ظلم، یا ترک کی وجہ سے تحلیل کی اجازت دیتا ہے، نان و نفقہ اور عدالتی علیحدگی کے انتظامات کے ساتھ۔",
+    "law_reference": "Divorce Act 1869",
+    "category": "Christian Divorce"
+  },
+  {
+    "id": 86,
+    "type": "legal_summary",
+    "summary_en": "The Guardians and Wards Act 1890 guides Family Courts in custody decisions, prioritizing the child’s welfare and considering factors like age, gender, and parental suitability.",
+    "summary_ur": "گارڈینز اینڈ وارڈز ایکٹ 1890 فیملی کورٹس کو تحویل کے فیصلوں میں رہنمائی دیتا ہے، بچے کی فلاح کو ترجیح دیتا ہے اور عمر، جنس، اور والدین کی مناسبیت جیسے عوامل پر غور کرتا ہے۔",
+    "law_reference": "Guardians and Wards Act 1890",
+    "category": "Custody"
+  },
+  {
+    "id": 87,
+    "type": "legal_summary",
+    "summary_en": "Maintenance under the West Pakistan Family Courts Act 1964 ensures financial support for wives and children, with interim orders and automatic annual increases to address inflation.",
+    "summary_ur": "ویسٹ پاکستان فیملی کورٹس ایکٹ 1964 کے تحت نان و نفقہ بیویوں اور بچوں کے لیے مالی امداد یقینی بناتا ہے، عبوری احکامات اور مہنگائی سے نمٹنے کے لیے خودکار سالانہ اضافے کے ساتھ۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 17A",
+    "category": "Maintenance"
+  },
+  {
+    "id": 88,
+    "type": "legal_summary",
+    "summary_en": "The Nikah Nama, registered under the Muslim Family Laws Ordinance 1961, is a critical marriage contract specifying mahr and divorce rights, ensuring legal clarity in disputes.",
+    "summary_ur": "نکاح نامہ، مسلم فیملی لاز آرڈیننس 1961 کے تحت رجسٹرڈ، ایک اہم شادی کا معاہدہ ہے جو مہر اور طلاق کے حقوق کو بیان کرتا ہے، تنازعات میں قانونی وضاحت یقینی بناتا ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 5",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 89,
+    "type": "legal_summary",
+    "summary_en": "Khula allows wives to initiate divorce through Family Courts, with grounds like cruelty or desertion, and may involve returning dower, under the Dissolution of Muslim Marriages Act 1939.",
+    "summary_ur": "خلع بیویوں کو فیملی کورٹس کے ذریعے طلاق شروع کرنے کی اجازت دیتا ہے، ظلم یا ترک جیسے اسباب کے ساتھ، اور مہر کی واپسی شامل ہو سکتی ہے، ڈسولیوشن آف مسلم میریجز ایکٹ 1939 کے تحت۔",
+    "law_reference": "Dissolution of Muslim Marriages Act 1939",
+    "category": "Khula"
+  },
+  {
+    "id": 90,
+    "type": "legal_summary",
+    "summary_en": "Family Courts under the West Pakistan Family Courts Act 1964 prioritize quick resolution of family disputes, with a six-month disposal limit and simplified evidence procedures.",
+    "summary_ur": "ویسٹ پاکستان فیملی کورٹس ایکٹ 1964 کے تحت فیملی کورٹس خاندانی تنازعات کے فوری حل کو ترجیح دیتی ہیں، چھ ماہ کی تصفیہ کی حد اور آسان ثبوت کے طریقہ کار کے ساتھ۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Section 12A",
+    "category": "Family Court"
+  },
+  {
+    "id": 91,
+    "type": "legal_summary",
+    "summary_en": "Talaq-i-Tafweez and Mubarat under the Muslim Family Laws Ordinance 1961 allow rapid divorce without court intervention, streamlining mutual or delegated divorce processes.",
+    "summary_ur": "مسلم فیملی لاز آرڈیننس 1961 کے تحت طلاقِ تفویض اور مبارات عدالت کی مداخلت کے بغیر تیزی سے طلاق کی اجازت دیتے ہیں، باہمی یا تفویض کردہ طلاق کے عمل کو آسان بناتے ہیں۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 8",
+    "category": "Talaq"
+  },
+  {
+    "id": 92,
+    "type": "legal_summary",
+    "summary_en": "The Muslim Family Laws Ordinance 1961 protects women from unrecorded divorces by requiring talaq registration, reducing risks of bigamy and ensuring legal clarity.",
+    "summary_ur": "مسلم فیملی لاز آرڈیننس 1961 طلاق کی رجسٹریشن کو لازمی قرار دے کر خواتین کو غیر ریکارڈ شدہ طلاق سے بچاتا ہے، دو شادیوں کے خطرات کو کم کرتا ہے اور قانونی وضاحت یقینی بناتا ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 7",
+    "category": "Talaq"
+  },
+  {
+    "id": 93,
+    "type": "document_template",
+    "document_type": "Nikah Nama",
+    "fields": {
+      "bride_name": "Placeholder",
+      "groom_name": "Placeholder",
+      "mahr_amount": "Placeholder",
+      "mahr_type": "Prompt/Deferred",
+      "witness_1": "Placeholder",
+      "witness_2": "Placeholder",
+      "delegated_divorce_right": "Yes/No"
+    },
+    "template_path": "data/templates/nikah_nama_template.pdf",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 94,
+    "type": "document_template",
+    "document_type": "Divorce Deed",
+    "fields": {
+      "husband_name": "Placeholder",
+      "wife_name": "Placeholder",
+      "talaq_date": "Placeholder",
+      "iddat_period_end": "Placeholder",
+      "union_council_name": "Placeholder"
+    },
+    "template_path": "data/templates/divorce_deed_template.pdf",
+    "category": "Talaq"
+  },
+  {
+    "id": 95,
+    "type": "document_template",
+    "document_type": "Khula Suit",
+    "fields": {
+      "plaintiff_name": "Placeholder",
+      "defendant_name": "Placeholder",
+      "grounds_for_khula": "Placeholder",
+      "witness_1": "Placeholder",
+      "witness_2": "Placeholder",
+      "court_name": "Placeholder"
+    },
+    "template_path": "data/templates/khula_suit_template.docx",
+    "category": "Khula"
+  },
+  {
+    "id": 96,
+    "type": "document_template",
+    "document_type": "Maintenance Claim",
+    "fields": {
+      "plaintiff_name": "Placeholder",
+      "defendant_name": "Placeholder",
+      "amount_claimed": "Placeholder",
+      "children_names": "Placeholder",
+      "court_name": "Placeholder"
+    },
+    "template_path": "data/templates/maintenance_claim_template.docx",
+    "category": "Maintenance"
+  },
+  {
+    "id": 97,
+    "type": "document_template",
+    "document_type": "Custody Petition",
+    "fields": {
+      "petitioner_name": "Placeholder",
+      "respondent_name": "Placeholder",
+      "child_name": "Placeholder",
+      "child_age": "Placeholder",
+      "grounds_for_custody": "Placeholder",
+      "court_name": "Placeholder"
+    },
+    "template_path": "data/templates/custody_petition_template.docx",
+    "category": "Custody"
+  },
+  {
+    "id": 98,
+    "type": "legal_summary",
+    "summary_en": "Custody and visitation rights under the West Pakistan Family Courts Act 1964 ensure the child’s welfare, allowing non-custodial parents to maintain contact with their children.",
+    "summary_ur": "ویسٹ پاکستان فیملی کورٹس ایکٹ 1964 کے تحت تحویل اور ملاقات کے حقوق بچے کی فلاح کو یقینی بناتے ہیں، غیر تحویلی والدین کو اپنے بچوں سے رابطہ رکھنے کی اجازت دیتے ہیں۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Schedule Part I",
+    "category": "Custody"
+  },
+  {
+    "id": 99,
+    "type": "legal_summary",
+    "summary_en": "The Nikah Nama’s delegated divorce right empowers women to dissolve marriages without court intervention, promoting gender equity under the Muslim Family Laws Ordinance 1961.",
+    "summary_ur": "نکاح نامہ کا تفویض کردہ طلاق کا حق خواتین کو عدالت کی مداخلت کے بغیر شادی ختم کرنے کی طاقت دیتا ہے، مسلم فیملی لاز آرڈیننس 1961 کے تحت صنفی مساوات کو فروغ دیتا ہے۔",
+    "law_reference": "Muslim Family Laws Ordinance 1961, Section 8",
+    "category": "Nikahnama"
+  },
+  {
+    "id": 100,
+    "type": "legal_summary",
+    "summary_en": "Family Courts’ jurisdiction under the West Pakistan Family Courts Act 1964 includes handling dowry, personal property, and child-related disputes, ensuring comprehensive family law coverage.",
+    "summary_ur": "ویسٹ پاکستان فیملی کورٹس ایکٹ 1964 کے تحت فیملی کورٹس کا اختیار جہیز، ذاتی جائیداد، اور بچوں سے متعلق تنازعات کو نمٹانے میں شامل ہے، خاندانی قانون کی جامع کوریج کو یقینی بناتا ہے۔",
+    "law_reference": "West Pakistan Family Courts Act 1964, Schedule Part I",
+    "category": "Family Court"
+  }
+]
